@@ -1,0 +1,30 @@
+name: Report a Problem
+description: Something is not working in the AIRA app or website.
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Do not share API keys, passwords, phone numbers or other private details.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem?
+      options:
+        - AIRA app
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AIRA version and phone
+      description: For example "v0.5, Redmi Note 12, Android 14"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true

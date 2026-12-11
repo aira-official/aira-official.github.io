@@ -1,0 +1,68 @@
+{
+  "app": {
+    "name": "AIRA",
+    "tagline": "Your AI Companion",
+    "slogan": "Your Phone. Your Voice. Your AIRA.",
+    "intro": "A smart AI voice assistant app for Android, made for you.",
+    "versionName": "0.5",
+    "minAndroid": "",
+    "platform": "Android",
+    "apkUrl": "https://github.com/rupanatha16-hub/AIRA-Download/releases/download/apk-latest/AIRA.apk",
+    "releaseApi": "https://api.github.com/repos/rupanatha16-hub/AIRA-Download/releases/tags/apk-latest",
+    "apkAssetName": "AIRA.apk",
+    "fallback": {
+      "build": "329",
+      "sizeBytes": 100244276,
+      "sizeText": "95.6 MB",
+      "releaseDate": "2026-12-11",
+      "releaseNotes": "AIRA APK, build #329"
+    }
+  },
+  "whatsNew": {
+    "summary": "",
+    "newFeatures": [],
+    "bugFixes": []
+  },
+  "features": [
+    { "icon": "mic", "title": "Voice Assistant", "short": "Speak & get help", "text": "Talk to AIRA with your voice. Tap the mic on the Home screen, choose AIRA's voice and use the \"Hey Dear\" wake switch." },
+    { "icon": "chat", "title": "Smart AI Chat", "short": "Ask anything", "text": "Type to AIRA in the chat tab and get smart answers. Chat uses your own Groq API key." },
+    { "icon": "phone", "title": "Phone Control", "short": "Control your phone", "text": "With Accessibility permission AIRA can help with screen control, and it can change your screen brightness." },
+    { "icon": "call", "title": "Calls", "short": "Make & answer calls", "text": "Ask AIRA to make a call, or to answer and end calls. AIRA can ask you before it calls anyone." },
+    { "icon": "sms", "title": "SMS", "short": "Send messages", "text": "Send SMS to your contacts by voice. You can turn on a confirmation step before every message." },
+    { "icon": "tasks", "title": "Tasks", "short": "Manage tasks", "text": "Keep your tasks and reminders in one place and see what AIRA has already done for you." },
+    { "icon": "files", "title": "Files & Memory", "short": "Memory & more", "text": "The Files tab shows what AIRA has saved: memories, reminders and completed tasks." },
+    { "icon": "hindi", "title": "Hindi Support", "short": "In Hindi & Hinglish", "text": "AIRA's menus and replies are in Hindi, made for people who speak Hindi and Hinglish." }
+  ],
+  "screenshots": [
+    { "src": "assets/screenshots/home.webp", "title": "Home Screen" },
+    { "src": "assets/screenshots/chat.webp", "title": "AI Chat Screen" },
+    { "src": "assets/screenshots/profile.webp", "title": "Profile and Settings" },
+    { "src": "assets/screenshots/permissions.webp", "title": "Permissions Screen" },
+    { "src": "assets/screenshots/files.webp", "title": "Files Screen" },
+    { "src": "assets/screenshots/about.webp", "title": "About AIRA" }
+  ],
+  "about": {
+    "text": "AIRA is an AI-powered voice assistant designed to make everyday phone tasks easier. It helps users interact with their phone through natural voice commands, manage tasks, open apps, communicate and access AI assistance from one place.",
+    "mission": "To bring the power of AI to every Android user, in a simple and friendly way.",
+    "capabilities": ["Voice commands", "AI chat", "Calls & SMS", "Tasks & reminders", "Memory", "Phone control"]
+  },
+  "founder": {
+    "name": "Rupnath",
+    "role": "Founder & Developer of AIRA",
+    "intro": "Rupnath is the founder, creator and developer of AIRA, the mind behind the app. AIRA is proudly built in India.",
+    "motto": "Dream Big... Build Smart..."
+  },
+  "links": {
+    "community": "https://chat.whatsapp.com/ELzrag2V8c7FWC66fm1CqU",
+    "support": "https://chat.whatsapp.com/Lvw1bmvPA7jB5DyCxS07A4?s=cl&p=a&iam=2"
+  },
+  "faq": [
+    { "q": "Is AIRA free to download?", "a": "Yes. You can download the AIRA APK for free from this website." },
+    { "q": "Why does AIRA need API keys?", "a": "AIRA uses Google Gemini for voice and Groq for chat. You add your own keys in Profile → API Keys, and the app says the key is saved on your phone. A free Gemini key is available from Google AI Studio." },
+    { "q": "Android shows a warning while installing. Is that normal?", "a": "Yes. AIRA is installed as an APK file, not from the Play Store, so Android asks you to allow installs from your browser. Only download AIRA from this official website." },
+    { "q": "Which permissions does AIRA ask for?", "a": "Microphone, contacts, making calls, answering and ending calls, sending SMS, notifications, changing brightness and Accessibility for screen control. You can see and manage them in Profile → Permissions." },
+    { "q": "How do I delete my chats?", "a": "Open Profile → Delete chats to delete your typed chats and Live conversations." },
+    { "q": "How do I update AIRA?", "a": "Download the latest APK from this page and install it over the app that is already on your phone." },
+    { "q": "Where can I get help?", "a": "Join the AIRA Support WhatsApp group, or report a problem from the Support section of this website." }
+  ]
+}

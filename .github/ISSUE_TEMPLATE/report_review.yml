@@ -1,0 +1,28 @@
+name: Report a Review
+description: Tell the developer about a review that is spam, abusive or wrong.
+title: "Report review"
+labels: ["report"]
+body:
+  - type: input
+    id: review_id
+    attributes:
+      label: Review number
+      description: For example "#12".
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Spam or advertising
+        - Abusive or offensive
+        - Fake or misleading
+        - Contains private information
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (optional)
